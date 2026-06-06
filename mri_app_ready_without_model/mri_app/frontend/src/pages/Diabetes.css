@@ -1,0 +1,342 @@
+.diabetes-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.diabetes-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.diabetes-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.diabetes-header p {
+  font-size: 1.1rem;
+  color: #6b7280;
+}
+
+.diabetes-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tab-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #6b7280;
+  transition: all 0.3s;
+}
+
+.tab-button:hover {
+  border-color: #1c82ad;
+  color: #1c82ad;
+  background: #f0f9ff;
+}
+
+.tab-button.active {
+  background: #1c82ad;
+  color: white;
+  border-color: #1c82ad;
+}
+
+.diabetes-content {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.diabetes-form-container h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.form-description {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.diabetes-form {
+  margin-top: 1.5rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.75rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #1c82ad;
+  box-shadow: 0 0 0 3px rgba(28, 130, 173, 0.1);
+}
+
+.submit-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 1rem;
+  background: #1c82ad;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.submit-button:hover:not(:disabled) {
+  background: #166086;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(28, 130, 173, 0.3);
+}
+
+.submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.upload-area {
+  margin-top: 2rem;
+}
+
+.upload-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 3rem;
+  border: 2px dashed #1c82ad;
+  border-radius: 12px;
+  background: #f0f9ff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.upload-label:hover {
+  background: #e0f2fe;
+  border-color: #166086;
+}
+
+.upload-label svg {
+  color: #1c82ad;
+}
+
+.upload-label span {
+  font-weight: 600;
+  color: #1c82ad;
+}
+
+.result-box {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: #f9fafb;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+}
+
+.result-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: #dc2626;
+}
+
+.result-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.result-status {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 10px;
+  background: white;
+}
+
+.result-status.diabetic {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.result-status.not-diabetic {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.result-status.low {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.result-status.moderate {
+  background: #fef3c7;
+  color: #f59e0b;
+}
+
+.result-status.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.result-status h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.result-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: white;
+  border-radius: 8px;
+}
+
+.result-item span:first-child {
+  font-weight: 600;
+  color: #374151;
+}
+
+.result-item span:last-child {
+  color: #6b7280;
+}
+
+.result-item ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: right;
+}
+
+.result-item li {
+  padding: 0.25rem 0;
+  color: #6b7280;
+}
+
+.risk-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.risk-badge.low {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.risk-badge.moderate {
+  background: #fef3c7;
+  color: #f59e0b;
+}
+
+.risk-badge.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.result-recommendation {
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  border-left: 4px solid #1c82ad;
+}
+
+.result-recommendation strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #111827;
+}
+
+.result-recommendation p {
+  margin: 0;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .diabetes-page {
+    padding: 1rem;
+  }
+
+  .diabetes-header h1 {
+    font-size: 2rem;
+  }
+
+  .diabetes-tabs {
+    flex-direction: column;
+  }
+
+  .tab-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .diabetes-content {
+    padding: 1.5rem;
+  }
+}
+

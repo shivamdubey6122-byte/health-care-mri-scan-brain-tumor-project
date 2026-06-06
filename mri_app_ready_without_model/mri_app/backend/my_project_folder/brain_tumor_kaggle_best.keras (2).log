@@ -1,0 +1,8 @@
+[{"stream_name":"stderr","time":6.933554924,"data":"/usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":6.933666803,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":6.998487732,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":9.502571856,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":9.502753362,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":9.504141502,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":9.505464314,"data":"[NbConvertApp] Writing 320903 bytes to __results__.html\n"}
+]

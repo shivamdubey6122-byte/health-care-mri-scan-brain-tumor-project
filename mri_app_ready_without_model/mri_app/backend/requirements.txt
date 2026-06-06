@@ -1,0 +1,16 @@
+fastapi==0.122.0
+uvicorn[standard]==0.22.0
+tensorflow==2.20.0
+
+pillow
+numpy
+scikit-image
+pydicom
+nibabel
+python-multipart
+aiofiles
+scikit-learn
+pandas
+joblib
+requests
+python-dotenv
